@@ -95,7 +95,7 @@ export default function EstimateDialog() {
   const progress = status === 'sent' ? 1 : step / 3
 
   return (
-    <div ref={root} className="est" style={{ display: 'none' }} role="dialog" aria-modal="true" aria-label="Get your free estimate">
+    <div ref={root} className="est" data-lenis-prevent style={{ display: 'none' }} role="dialog" aria-modal="true" aria-label="Get your free estimate">
       <div className="est__scrim" onClick={() => setOpen(false)} />
       <div ref={panel} className="est__panel">
         <header className="est__head">
@@ -107,7 +107,7 @@ export default function EstimateDialog() {
 
         {status === 'sent' ? (
           <>
-            <div className="est__body est__done" ref={body}>
+            <div className="est__body est__done" ref={body} data-lenis-prevent>
               <span className="est__check"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
               <h3>{site.formEndpoint ? 'Request received, thank you!' : 'Almost done, send the email'}</h3>
               <p>{site.formEndpoint ? 'Veterans HVAC/R will review your request and contact you soon.' : 'Your email app should have opened with your request ready to send. Hit send and we will contact you soon.'}</p>
@@ -120,7 +120,7 @@ export default function EstimateDialog() {
             <ol className="est__dots" aria-hidden="true">
               {[1, 2, 3].map((n) => <li key={n} className={n <= step ? 'is-on' : ''} />)}
             </ol>
-            <div className="est__body" ref={body} key={step}>
+            <div className="est__body" ref={body} key={step} data-lenis-prevent>
               <p className="est__step">Step {step} of 3</p>
 
               {step === 1 && (

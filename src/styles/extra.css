@@ -308,3 +308,5 @@ html.est-open .dock, html.menu-open .dock { opacity: 0; pointer-events: none; }
   .hero .h1 { font-size: 32px; }
 }
 .hdr.is-menu .hdr__call { opacity: 0; pointer-events: none; }
+.est__body, .mmenu { -webkit-overflow-scrolling: touch; touch-action: pan-y; }
+.mmenu { overflow-y: auto; overscroll-behavior: contain; }

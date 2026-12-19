@@ -146,7 +146,7 @@ export default function Header() {
         <div ref={bar} className="hdr__progress" />
       </div>
 
-      <div ref={menuRef} className="mmenu" style={{ display: 'none' }}>
+      <div ref={menuRef} className="mmenu" data-lenis-prevent style={{ display: 'none' }}>
         <div className="mmenu__in">
           <nav aria-label="Mobile">
             {mobileNav.map(([t, to], i) => (

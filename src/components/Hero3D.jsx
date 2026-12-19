@@ -43,7 +43,7 @@ export default function Hero3D({ photo, alt, chips = [] }) {
         <img className="h3d__mark" data-z="-140" src="/images/mark.png" alt="" aria-hidden="true" />
         <div className="h3d__ring" data-z="-70" aria-hidden="true" />
         <figure className="h3d__photo" data-z="0">
-          <img src={photo} alt={alt} fetchpriority="high" decoding="async" />
+          <img src={photo} alt={alt} fetchPriority="high" decoding="async" />
         </figure>
         {chips.map((c, i) => (
           <div key={c.text} className={`h3d__chip h3d__chip--${i + 1}`} data-z={70 + i * 45}>

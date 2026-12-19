@@ -4,6 +4,7 @@ import { scrollToTarget } from '../lib/scroll'
 import { site, footerCols } from '../data/site'
 import Icon from './Icon'
 import { TLink, Button } from './UI'
+import { IconRow } from './ContactDock'
 
 export default function Footer() {
   const root = useRef(null)
@@ -66,9 +67,9 @@ export default function Footer() {
             <p className="ft__h2">Off-Site</p>
             <a className="ft__phone" href={`tel:${site.tel2}`}>{site.phone2}</a>
             <div className="ft__actions">
-              <Button to="/#schedule" variant="light" className="ft__btn">Drop us a line!</Button>
-              <a className="ft__ig" href={site.instagram} target="_blank" rel="noopener noreferrer" aria-label="Veterans HVAC/R on Instagram"><Icon name="instagram" size={18} /></a>
+              <Button to="/#schedule" variant="light" className="ft__btn">Free Estimate</Button>
             </div>
+            <IconRow className="icorow--ft" />
           </div>
         </div>
 

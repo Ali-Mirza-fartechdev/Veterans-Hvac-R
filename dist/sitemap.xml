@@ -1,7 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://veteranshvacr.com/</loc></url>
-  <url><loc>https://veteranshvacr.com/about</loc></url>
-  <url><loc>https://veteranshvacr.com/services</loc></url>
-  <url><loc>https://veteranshvacr.com/contact</loc></url>
+  <url><loc>https://veteranshvacr.com/</loc><lastmod>2026-12-19</lastmod><priority>1.0</priority></url>
+  <url><loc>https://veteranshvacr.com/about</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://veteranshvacr.com/services</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://veteranshvacr.com/services/hvac-installation</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+  <url><loc>https://veteranshvacr.com/services/air-conditioning</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+  <url><loc>https://veteranshvacr.com/services/heating</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+  <url><loc>https://veteranshvacr.com/services/commercial-refrigeration</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+  <url><loc>https://veteranshvacr.com/services/walk-in-reach-in-coolers-freezers</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+  <url><loc>https://veteranshvacr.com/services/rooftop-units</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+  <url><loc>https://veteranshvacr.com/services/ventilation-systems</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+  <url><loc>https://veteranshvacr.com/services/emergency-repairs-preventative-maintenance</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+  <url><loc>https://veteranshvacr.com/commercial-hvac</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://veteranshvacr.com/residential-hvac</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://veteranshvacr.com/service-area</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://veteranshvacr.com/faq</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://veteranshvacr.com/free-estimate</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+  <url><loc>https://veteranshvacr.com/contact</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
 </urlset>

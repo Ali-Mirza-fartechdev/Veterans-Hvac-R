@@ -1,18 +1,20 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react()],
+  ssr: { noExternal: ['gsap'] },
   build: {
     target: 'es2020',
-    chunkSizeWarningLimit: 900,
-    rollupOptions: {
-      output: {
-        manualChunks(id) {
-          if (id.includes('node_modules/gsap')) return 'gsap'
-          if (id.includes('node_modules/react')) return 'react'
+    rollupOptions: isSsrBuild
+      ? {}
+      : {
+          output: {
+            manualChunks(id) {
+              if (id.includes('node_modules/gsap')) return 'gsap'
+              if (id.includes('node_modules/react')) return 'react'
+            },
+          },
         },
-      },
-    },
   },
-})
+}))

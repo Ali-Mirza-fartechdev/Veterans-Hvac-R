@@ -1,7 +1,8 @@
 import { site } from '../data/site'
 import Icon from '../components/Icon'
 import Photo from '../components/Photo'
-import InquiryForm from '../components/InquiryForm'
+import EstimateCard from '../components/EstimateCard'
+import { IconRow } from '../components/ContactDock'
 import { PageIntro } from '../sections/Blocks'
 import { Button } from '../components/UI'
 
@@ -13,7 +14,7 @@ export default function Contact() {
         eyebrow="Servicing Northeast Florida!"
         title="Contact Veterans HVAC for Your HVAC Services"
         lead="Contact Veterans HVAC for all your HVAC needs for both your business and home!"
-        actions={<Button to="/contact#inquiries">Drop us a line!</Button>}
+        actions={<Button to="/#schedule">Free Estimate</Button>}
         media={<Photo src="/images/van-night.jpg" alt="Veterans HVAC/R owner and his son beside the company van" ratio="4 / 3" tilt priority className="photo--shadow" />}
       >
         <div className="cinfo" data-stagger="0.1">
@@ -22,6 +23,7 @@ export default function Contact() {
           <a className="cinfo__card" href={`tel:${site.tel}`}><Icon name="phone" size={18} /><span><small>Main Office</small><b>{site.phone}</b></span></a>
           <a className="cinfo__card" href={`tel:${site.tel2}`}><Icon name="phone" size={18} /><span><small>Off-Site</small><b>{site.phone2}</b></span></a>
         </div>
+        <IconRow />
       </PageIntro>
 
       <section className="mapsec" data-reveal>
@@ -30,10 +32,12 @@ export default function Contact() {
       </section>
 
       <section className="inquiries" id="inquiries">
-        <div className="wrap inquiries__in">
-          <h2 className="h2 h2--light" data-split="kinetic">Inquiries</h2>
-          <i className="inquiries__rule" data-line />
-          <InquiryForm />
+        <div className="wrap inquiries__grid">
+          <div className="inquiries__copy">
+            <h2 className="h2 h2--light" data-split="kinetic">Get your free estimate</h2>
+            <p className="lead lead--light" data-reveal>Tell us what you need and we’ll review your request and contact you. Prefer to talk? Call {site.phone}.</p>
+          </div>
+          <EstimateCard />
         </div>
       </section>
     </>

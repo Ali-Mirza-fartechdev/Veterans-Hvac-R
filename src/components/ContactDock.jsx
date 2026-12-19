@@ -7,7 +7,7 @@ export const contactItems = [
   { k: 'mail', label: 'Email us', sub: site.email, href: `mailto:${site.email}`, icon: 'mail' },
   { k: 'ig', label: 'Instagram', sub: 'Follow us', href: site.instagram, icon: 'instagram', external: true },
   { k: 'tel', label: 'Main Office', sub: site.phone, href: `tel:${site.tel}`, icon: 'phone' },
-  { k: 'tel2', label: 'Off-Site', sub: site.phone2, href: `tel:${site.tel2}`, icon: 'phone' },
+  { k: 'tel2', label: 'Off Site', sub: site.phone2, href: `tel:${site.tel2}`, icon: 'phone' },
 ]
 
 const openEstimate = () => window.dispatchEvent(new Event('vd:schedule'))

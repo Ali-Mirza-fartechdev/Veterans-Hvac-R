@@ -13,7 +13,7 @@ export default function EstimateCard({ title = 'Request a free estimate', intro 
     const f = Object.fromEntries(new FormData(e.currentTarget))
     if (f.company) return
     if (!validPhone(f.phone || '')) return setErr('Please enter a phone number we can reach you at.')
-    if (!validZip(f.zip || '')) return setErr('Please enter a 5-digit ZIP code.')
+    if (!validZip(f.zip || '')) return setErr('Please enter a 5 digit ZIP code.')
     if (!validEmail(f.email || '')) return setErr('That email doesn’t look right.')
     setErr(''); setStatus('sending')
     try { await sendEstimate({ service: f.service, name: f.name, phone: f.phone, email: f.email, zip: f.zip, notes: f.notes }); setStatus('sent'); e.target.reset() } catch { setStatus('error') }

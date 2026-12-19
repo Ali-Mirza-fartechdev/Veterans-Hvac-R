@@ -51,7 +51,7 @@ export default function ContentPage({ path }) {
         </div>
       </section>
 
-      <Marquee className="marquee--sand" items={[...site.disciplines, 'Veteran-Owned', 'Northeast Florida']} />
+      <Marquee className="marquee--sand" items={[...site.disciplines, 'Veteran Owned', 'Northeast Florida']} />
 
       {d.sections.map((s, i) => (
         <section className={`split ${i % 2 ? 'split--stone' : ''}`} key={s.h2}>
@@ -87,7 +87,7 @@ export default function ContentPage({ path }) {
 
       <section className="sec sec--stone">
         <div className="wrap">
-          <SectionHead title="How working with us goes" lead="Simple, clear and no-pressure from first call to final walk-through." />
+          <SectionHead title="How working with us goes" lead="Simple, clear and no pressure from first call to final walk through." />
           <Steps items={process} />
         </div>
       </section>

@@ -173,7 +173,7 @@ export function Quotes({ items }) {
 }
 
 /* ---------- CTA band ---------- */
-export function Cta({ title = 'Contact Veterans HVAC for all your HVAC needs.', text = 'For both your business and home — servicing Northeast Florida.', primary = 'Free Estimate' }) {
+export function Cta({ title = 'Contact Veterans HVAC for all your HVAC needs.', text = 'For both your business and home, servicing Northeast Florida.', primary = 'Free Estimate' }) {
   return (
     <section className="cta" id="cta">
       <img className="cta__mark" src="/images/mark.png" alt="" aria-hidden="true" data-parallax="0.12" />
@@ -185,7 +185,7 @@ export function Cta({ title = 'Contact Veterans HVAC for all your HVAC needs.', 
           <Button to="/#schedule" variant="light">{primary}</Button>
           <Button href={`tel:${site.tel}`} variant="ghost-light" icon="phone">Main Office: {site.phone}</Button>
         </div>
-        <p className="cta__fine" data-reveal data-delay="0.25">Off-Site: <a href={`tel:${site.tel2}`}>{site.phone2}</a> &nbsp;•&nbsp; <a href={`mailto:${site.email}`}>{site.email}</a></p>
+        <p className="cta__fine" data-reveal data-delay="0.25">Off Site: <a href={`tel:${site.tel2}`}>{site.phone2}</a> &nbsp;•&nbsp; <a href={`mailto:${site.email}`}>{site.email}</a></p>
       </div>
     </section>
   )

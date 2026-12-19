@@ -4,7 +4,7 @@ import { TLink } from './UI'
 import Icon from './Icon'
 
 /**
- * Image accordion — panels expand on hover / focus / tap with an overshoot ease.
+ * Image accordion, panels expand on hover / focus / tap with an overshoot ease.
  * Horizontal on desktop, vertical on mobile (CSS switches the axis; flex-grow does the rest).
  * items: [{ title, text, img, alt, to?, cta? }]
  */

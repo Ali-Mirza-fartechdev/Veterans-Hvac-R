@@ -21,7 +21,7 @@ export default function Contact() {
           <div className="cinfo__card"><h2>Veterans HVAC/R</h2><p><Icon name="pin" size={15} /> {site.location}</p></div>
           <a className="cinfo__card" href={`mailto:${site.email}`}><Icon name="mail" size={18} /><span><small>Email</small><b>{site.email}</b></span></a>
           <a className="cinfo__card" href={`tel:${site.tel}`}><Icon name="phone" size={18} /><span><small>Main Office</small><b>{site.phone}</b></span></a>
-          <a className="cinfo__card" href={`tel:${site.tel2}`}><Icon name="phone" size={18} /><span><small>Off-Site</small><b>{site.phone2}</b></span></a>
+          <a className="cinfo__card" href={`tel:${site.tel2}`}><Icon name="phone" size={18} /><span><small>Off Site</small><b>{site.phone2}</b></span></a>
         </div>
         <IconRow />
       </PageIntro>

@@ -81,7 +81,7 @@ export default function Header() {
 
       <div className="hdr__main" onMouseLeave={closeDrop}>
         <div className="wrap hdr__main-in">
-          <TLink to="/" className="logo" aria-label="Veterans HVAC/R — home">
+          <TLink to="/" className="logo" aria-label="Veterans HVAC/R, home">
             <img className="logo__img" src="/images/mark.png" alt="" width="56" height="39" />
             <span className="logo__t">
               <span className="logo__name">VETERANS <b>HVAC/R</b></span>
@@ -157,7 +157,7 @@ export default function Header() {
           <div className="mmenu__foot">
             <button type="button" className="mmenu__est" onClick={() => { setMenu(false); window.dispatchEvent(new Event('vd:schedule')) }}>Free Estimate</button>
             <a href={`tel:${site.tel}`} className="mmenu__phone">{site.phone}</a>
-            <p>Main Office · Off-Site {site.phone2}</p>
+            <p>Main Office · Off Site {site.phone2}</p>
             <p>{site.email}</p>
           </div>
         </div>

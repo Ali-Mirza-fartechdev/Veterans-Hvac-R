@@ -12,7 +12,7 @@ export default function Services() {
       <PageIntro
         crumb="Services"
         title="HVAC Installation Services by Veterans HVAC/R"
-        lead="Air Conditioning, Heating, Refrigeration and Ventilation — installed, repaired and maintained for commercial and residential customers across Northeast Florida."
+        lead="Air Conditioning, Heating, Refrigeration and Ventilation, installed, repaired and maintained for commercial and residential customers across Northeast Florida."
         actions={<><Button to="/#schedule">Free Estimate</Button><ArrowLink to="/contact">Contact us</ArrowLink></>}
         media={<Photo src="/images/van-day.jpg" alt="Veterans HVAC/R service van outside a commercial building" ratio="16 / 10" tilt priority className="photo--shadow" />}
       />
@@ -45,7 +45,7 @@ export default function Services() {
 
       <section className="sec">
         <div className="wrap">
-          <SectionHead title="How it works" lead="Simple, clear and no-pressure." />
+          <SectionHead title="How it works" lead="Simple, clear and no pressure." />
           <Steps items={process} />
         </div>
       </section>

@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react'
 import { gsap, prefersReduced } from '../lib/motion'
 import { state } from '../lib/scroll'
 
-/** Kinetic marquee — drifts constantly, speeds up and reverses with scroll velocity. */
+/** Kinetic marquee, drifts constantly, speeds up and reverses with scroll velocity. */
 export default function Marquee({ items, className = '' }) {
   const track = useRef(null)
   useEffect(() => {

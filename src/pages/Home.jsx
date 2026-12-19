@@ -18,14 +18,14 @@ const chips = [
 ]
 
 const audiences = [
-  { title: 'Commercial HVAC & Refrigeration', text: 'Rooftop units, walk-in coolers and freezers, commercial refrigeration and ventilation for businesses.', img: '/images/walk-in.jpg', alt: 'Commercial reach-in cooler', to: '/commercial-hvac', cta: 'Commercial services' },
+  { title: 'Commercial HVAC & Refrigeration', text: 'Rooftop units, walk in coolers and freezers, commercial refrigeration and ventilation for businesses.', img: '/images/walk-in.jpg', alt: 'Commercial reach in cooler', to: '/commercial-hvac', cta: 'Commercial services' },
   { title: 'Residential HVAC', text: 'Air conditioning, heating and ventilation installation, repair and maintenance for your home.', img: '/images/van-night.jpg', alt: 'Veterans HVAC/R owner and son beside the van', to: '/residential-hvac', cta: 'Residential services' },
 ]
 
 export default function Home() {
   return (
     <>
-      {/* HERO — owner photo in a 3D-parallax stage */}
+      {/* HERO, owner photo in a 3D-parallax stage */}
       <section className="hero" data-hero>
         <div className="wrap hero__grid">
           <div className="hero__copy">
@@ -48,10 +48,10 @@ export default function Home() {
 
       <Marquee className="marquee--sand" items={['Engineered for Comfort.', 'Built by Veterans.', 'Air Conditioning', 'Heating', 'Refrigeration', 'Ventilation']} />
 
-      {/* SERVICES — image accordion (each panel links to its own page) */}
+      {/* SERVICES, image accordion (each panel links to its own page) */}
       <section className="services" id="services">
         <div className="wrap">
-          <SectionHead title="HVAC Installation Services by Veterans HVAC/R" lead="Commercial and residential installation, air conditioning, heating, refrigeration, ventilation, repair and maintenance — hover or tap a service to open it." />
+          <SectionHead title="HVAC Installation Services by Veterans HVAC/R" lead="Commercial and residential installation, air conditioning, heating, refrigeration, ventilation, repair and maintenance, hover or tap a service to open it." />
           <ImageAccordion items={services.map((s) => ({ ...s, cta: 'View service' }))} />
           <div className="center" data-reveal><ArrowLink to="/services">See all services</ArrowLink></div>
         </div>
@@ -60,7 +60,7 @@ export default function Home() {
       {/* WHY */}
       <section className="dark sec why">
         <div className="wrap">
-          <SectionHead tone="dark" title="Why Northeast Florida chooses Veterans HVAC/R" lead="Veteran-owned, built on discipline, integrity and technical excellence." />
+          <SectionHead tone="dark" title="Why Northeast Florida chooses Veterans HVAC/R" lead="Veteran owned, built on discipline, integrity and technical excellence." />
           <TiltCards items={whyUs} tone="dark" cols={4} numbered />
         </div>
       </section>
@@ -82,12 +82,12 @@ export default function Home() {
         </div>
       </section>
 
-      <ParallaxBand img="/images/rooftop.jpg" alt="Technician servicing a rooftop HVAC unit" title="Rain or shine, the job gets done." text="Disciplined work, honest recommendations and follow-through on every call." />
+      <ParallaxBand img="/images/rooftop.jpg" alt="Technician servicing a rooftop HVAC unit" title="Rain or shine, the job gets done." text="Disciplined work, honest recommendations and follow through on every call." />
 
-      {/* COMMERCIAL / RESIDENTIAL — 2-panel accordion */}
+      {/* COMMERCIAL / RESIDENTIAL, 2-panel accordion */}
       <section className="sec">
         <div className="wrap">
-          <SectionHead title="For your business and your home" lead="One veteran-owned team for HVAC, refrigeration and ventilation." />
+          <SectionHead title="For your business and your home" lead="One veteran owned team for HVAC, refrigeration and ventilation." />
           <ImageAccordion items={audiences} className="acc--short acc--two" />
         </div>
       </section>
@@ -95,7 +95,7 @@ export default function Home() {
       {/* PROCESS */}
       <section className="sec sec--stone">
         <div className="wrap">
-          <SectionHead title="How it works" lead="Simple, clear and no-pressure." />
+          <SectionHead title="How it works" lead="Simple, clear and no pressure." />
           <Steps items={process} />
         </div>
       </section>
@@ -114,7 +114,7 @@ export default function Home() {
         <div className="wrap inquiries__grid">
           <div className="inquiries__copy">
             <h2 className="h2 h2--light" data-split="kinetic">Get your free estimate</h2>
-            <p className="lead lead--light" data-reveal>Contact Veterans HVAC for all your HVAC needs for both your business and home. Tell us about your project — we’ll review your request and contact you.</p>
+            <p className="lead lead--light" data-reveal>Contact Veterans HVAC for all your HVAC needs for both your business and home. Tell us about your project, we’ll review your request and contact you.</p>
             <p className="inquiries__cap" data-reveal>Prefer to reach us directly?</p>
             <IconRow />
           </div>

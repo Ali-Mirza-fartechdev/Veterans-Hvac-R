@@ -2,7 +2,7 @@ import { useLayoutEffect } from 'react'
 import { gsap, ScrollTrigger, SplitText, prefersReduced, isDesktop, isFinePointer, OVER } from './motion'
 
 /**
- * Declarative scroll choreography. Pages stay clean — they just tag markup:
+ * Declarative scroll choreography. Pages stay clean, they just tag markup:
  *
  *  data-split="mask"     headline: line-by-line masked rise (SplitText)
  *  data-split="fade"     paragraph: soft line fade/rise
@@ -26,7 +26,7 @@ export function useReveals(rootRef, deps = []) {
       ctx = gsap.context(() => {
         const start = 'top 88%'
 
-        // 0 — kinetic typography: per-character rise with overshoot + pointer-reactive letters
+        // 0, kinetic typography: per-character rise with overshoot + pointer-reactive letters
         root.querySelectorAll('[data-split="kinetic"]').forEach((el) => {
           const delay = parseFloat(el.dataset.delay || 0)
           const hero = el.hasAttribute('data-hero-kin')
@@ -65,7 +65,7 @@ export function useReveals(rootRef, deps = []) {
           })
         })
 
-        // 1 — headline masks
+        // 1, headline masks
         root.querySelectorAll('[data-split]:not([data-split="kinetic"])').forEach((el) => {
           const mode = el.dataset.split
           const delay = parseFloat(el.dataset.delay || 0)
@@ -90,7 +90,7 @@ export function useReveals(rootRef, deps = []) {
           })
         })
 
-        // 2 — generic reveals
+        // 2, generic reveals
         root.querySelectorAll('[data-reveal]').forEach((el) => {
           const delay = parseFloat(el.dataset.delay || 0)
           if (el.dataset.reveal === 'clip') {
@@ -114,7 +114,7 @@ export function useReveals(rootRef, deps = []) {
           }
         })
 
-        // 3 — staggered groups
+        // 3, staggered groups
         root.querySelectorAll('[data-stagger]').forEach((parent) => {
           const gap = parseFloat(parent.dataset.stagger || 0.09)
           gsap.fromTo(
@@ -125,7 +125,7 @@ export function useReveals(rootRef, deps = []) {
           )
         })
 
-        // 4 — hairlines
+        // 4, hairlines
         root.querySelectorAll('[data-line]').forEach((el) => {
           gsap.fromTo(
             el,
@@ -135,7 +135,7 @@ export function useReveals(rootRef, deps = []) {
           )
         })
 
-        // 5 — counters
+        // 5, counters
         root.querySelectorAll('[data-count]').forEach((el) => {
           const end = parseFloat(el.dataset.count)
           const dec = parseInt(el.dataset.decimals || 0, 10)
@@ -149,7 +149,7 @@ export function useReveals(rootRef, deps = []) {
             scrollTrigger: { trigger: el, start: 'top 92%', once: true } })
         })
 
-        // 6 — parallax (desktop only; cheap & subtle)
+        // 6, parallax (desktop only; cheap & subtle)
         if (isDesktop()) {
           root.querySelectorAll('[data-parallax]').forEach((el) => {
             const amt = parseFloat(el.dataset.parallax)
@@ -158,7 +158,7 @@ export function useReveals(rootRef, deps = []) {
           })
         }
 
-        // 6b — velocity skew: elements tagged data-skew lean into the scroll direction
+        // 6b, velocity skew: elements tagged data-skew lean into the scroll direction
         const skewEls = root.querySelectorAll('[data-skew]')
         if (skewEls.length) {
           const set = gsap.quickSetter(skewEls, 'skewX', 'deg')
@@ -175,7 +175,7 @@ export function useReveals(rootRef, deps = []) {
           })
         }
 
-        // 7 — scrubbed fills (progress rails)
+        // 7, scrubbed fills (progress rails)
         root.querySelectorAll('[data-scrub-fill]').forEach((el) => {
           const axis = el.dataset.scrubFill === 'x' ? 'scaleX' : 'scaleY'
           gsap.fromTo(el, { [axis]: 0 }, { [axis]: 1, ease: 'none',

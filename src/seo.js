@@ -6,15 +6,15 @@ const ORIGIN = site.url
 const staticSeo = {
   '/': {
     title: 'Veterans HVAC/R | HVAC & Refrigeration in Green Cove Springs, FL & Northeast Florida',
-    description: 'Veteran-owned HVAC/R in Green Cove Springs, FL. Air conditioning, heating, refrigeration and ventilation for homes and businesses across Northeast Florida. 20 years of expertise. Free estimate.',
+    description: 'Veteran owned HVAC/R in Green Cove Springs, FL. Air conditioning, heating, refrigeration and ventilation for homes and businesses across Northeast Florida. 20 years of expertise. Free estimate.',
   },
   '/about': {
-    title: 'About Veterans HVAC/R | Veteran-Owned HVAC Company in Green Cove Springs, FL',
-    description: 'Meet Christopher, owner of Veterans HVAC/R — 20 years of HVAC expertise and nearly two decades in the Air Force. Discipline, integrity and technical excellence for Northeast Florida.',
+    title: 'About Veterans HVAC/R | Veteran Owned HVAC Company in Green Cove Springs, FL',
+    description: 'Meet Christopher, owner of Veterans HVAC/R | 20 years of HVAC expertise and nearly two decades in the Air Force. Discipline, integrity and technical excellence for Northeast Florida.',
   },
   '/services': {
     title: 'HVAC, Refrigeration & Ventilation Services | Veterans HVAC/R, Northeast Florida',
-    description: 'Commercial and residential HVAC installation, air conditioning, heating, commercial refrigeration, walk-in coolers and freezers, rooftop units, ventilation, emergency repairs and maintenance.',
+    description: 'Commercial and residential HVAC installation, air conditioning, heating, commercial refrigeration, walk in coolers and freezers, rooftop units, ventilation, emergency repairs and maintenance.',
   },
   '/faq': {
     title: 'HVAC & Refrigeration FAQ | Veterans HVAC/R, Green Cove Springs FL',
@@ -26,7 +26,7 @@ const staticSeo = {
   },
   '/contact': {
     title: 'Contact Veterans HVAC/R | Green Cove Springs, FL | 904-651-4978',
-    description: 'Contact Veterans HVAC/R in Green Cove Springs, FL. Main office 904-651-4978, off-site 802-760-0783, veteranshvacr@gmail.com. Servicing Northeast Florida.',
+    description: 'Contact Veterans HVAC/R in Green Cove Springs, FL. Main office 904-651-4978, off site 802-760-0783, veteranshvacr@gmail.com. Servicing Northeast Florida.',
   },
 }
 

@@ -192,3 +192,5 @@ html.est-open .dock, html.menu-open .dock { opacity: 0; pointer-events: none; }
   .hero, .hero--page { padding-top: calc(var(--hdr) + 36px); }
 }
 .photo[style*="aspect-ratio"] > .photo__clip { position: absolute; inset: 0; }
+.icorow li, .ft__col .icorow li + li { margin: 0; }
+.ft__col .icorow { align-items: center; }

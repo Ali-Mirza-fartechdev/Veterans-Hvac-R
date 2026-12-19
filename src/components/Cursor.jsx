@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { gsap, isFinePointer, prefersReduced } from '../lib/motion'
 
-/** Precision ring cursor — grows on interactive elements, shows a label on [data-cursor] */
+/** Precision ring cursor, grows on interactive elements, shows a label on [data-cursor] */
 export default function Cursor() {
   const ring = useRef(null)
   const dot = useRef(null)

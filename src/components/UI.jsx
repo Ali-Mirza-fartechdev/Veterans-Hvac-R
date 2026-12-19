@@ -74,7 +74,7 @@ export function Button({ to, href, variant = 'dark', icon, children, className =
   return <a ref={ref} href={href} className={cls} {...rest}>{inner}</a>
 }
 
-/** "VIEW REPAIR STANDARDS →" — arrow slides, underline draws */
+/** "VIEW REPAIR STANDARDS →", arrow slides, underline draws */
 export function ArrowLink({ to, children, tone = 'ink', className = '', ...rest }) {
   return (
     <TLink to={to} className={`arrow-link arrow-link--${tone} ${className}`} {...rest}>

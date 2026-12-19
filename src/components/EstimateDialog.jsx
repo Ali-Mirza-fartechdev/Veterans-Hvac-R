@@ -21,7 +21,7 @@ function Opts({ options, value, onChange, optional }) {
   )
 }
 
-/** 3-step "Get Your Free Estimate" popup — opened by any link to /#schedule or the dock button */
+/** 3-step "Get Your Free Estimate" popup, opened by any link to /#schedule or the dock button */
 export default function EstimateDialog() {
   const [open, setOpen] = useState(false)
   const [step, setStep] = useState(1)
@@ -76,7 +76,7 @@ export default function EstimateDialog() {
       if (!validPhone(d.phone)) e.phone = 'Please enter a phone number we can reach you at.'
     }
     if (step === 2) {
-      if (!validZip(d.zip)) e.zip = 'Please enter a 5-digit ZIP code.'
+      if (!validZip(d.zip)) e.zip = 'Please enter a 5 digit ZIP code.'
       if (!d.size) e.size = 'Please choose a project size.'
     }
     if (step === 3 && !validEmail(d.email)) e.email = 'That email doesn’t look right.'
@@ -109,7 +109,7 @@ export default function EstimateDialog() {
           <>
             <div className="est__body est__done" ref={body}>
               <span className="est__check"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M5 12.5l4.5 4.5L19 7" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
-              <h3>{site.formEndpoint ? 'Request received — thank you!' : 'Almost done — send the email'}</h3>
+              <h3>{site.formEndpoint ? 'Request received, thank you!' : 'Almost done, send the email'}</h3>
               <p>{site.formEndpoint ? 'Veterans HVAC/R will review your request and contact you soon.' : 'Your email app should have opened with your request ready to send. Hit send and we will contact you soon.'}</p>
               <p>Need us sooner? Call <a href={`tel:${site.tel}`}>{site.phone}</a>.</p>
             </div>
@@ -136,7 +136,7 @@ export default function EstimateDialog() {
 
               {step === 2 && (
                 <>
-                  <label className="est__f"><span>ZIP Code</span><input {...input('zip')} inputMode="numeric" maxLength={5} placeholder="5-digit ZIP" autoComplete="postal-code" />{err.zip && <em className="est__err">{err.zip}</em>}<small>We serve {site.city} and nearby {site.area} areas</small></label>
+                  <label className="est__f"><span>ZIP Code</span><input {...input('zip')} inputMode="numeric" maxLength={5} placeholder="5 digit ZIP" autoComplete="postal-code" />{err.zip && <em className="est__err">{err.zip}</em>}<small>We serve {site.city} and nearby {site.area} areas</small></label>
                   <fieldset><legend>How big is the project?</legend><Opts options={SIZES} value={d.size} onChange={set('size')} />{err.size && <p className="est__err">{err.size}</p>}</fieldset>
                   <fieldset><legend>When do you want to start? <small>(optional)</small></legend><Opts options={WHEN} value={d.when} onChange={set('when')} optional /></fieldset>
                   <fieldset><legend>Property type <small>(optional)</small></legend><Opts options={PROPERTY} value={d.type} onChange={set('type')} optional /></fieldset>

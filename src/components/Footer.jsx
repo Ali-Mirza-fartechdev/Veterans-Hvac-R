@@ -43,7 +43,7 @@ export default function Footer() {
             <img className="ft__logo-img" src="/images/mark.png" alt="" width="84" height="58" />
             <p className="ft__logo">VETERANS HVAC/R</p>
             <p className="ft__tag">{site.tagline}</p>
-            <p className="ft__about">Air Conditioning · Heating · Refrigeration · Ventilation. Veteran-owned HVAC/R service for your business and home, servicing {site.area}.</p>
+            <p className="ft__about">Air Conditioning · Heating · Refrigeration · Ventilation. Veteran owned HVAC/R service for your business and home, servicing {site.area}.</p>
           </div>
 
           {footerCols.map((c) => (
@@ -64,7 +64,7 @@ export default function Footer() {
             <a className="ft__small ft__mail" href={`mailto:${site.email}`}>{site.email}</a>
             <p className="ft__h2">Main Office</p>
             <a className="ft__phone" href={`tel:${site.tel}`}>{site.phone}</a>
-            <p className="ft__h2">Off-Site</p>
+            <p className="ft__h2">Off Site</p>
             <a className="ft__phone" href={`tel:${site.tel2}`}>{site.phone2}</a>
             <div className="ft__actions">
               <Button to="/#schedule" variant="light" className="ft__btn">Free Estimate</Button>
@@ -74,7 +74,7 @@ export default function Footer() {
         </div>
 
         <div className="ft__legal">
-          <p>Copyright © {new Date().getFullYear()} Veterans HVAC/R - All Rights Reserved.</p>
+          <p>Copyright © {new Date().getFullYear()} Veterans HVAC/R. All Rights Reserved.</p>
         </div>
       </div>
 

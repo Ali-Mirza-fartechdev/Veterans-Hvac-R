@@ -12,19 +12,32 @@ export default function ImageAccordion({ items, initial = 0, className = '' }) {
   const [active, setActive] = useState(initial)
   const root = useRef(null)
   const first = useRef(true)
+  const activeRef = useRef(initial)
   const GROW = 5
+
+  const sizes = (panels, idx) => {
+    const phone = window.matchMedia('(max-width: 767px)').matches
+    return phone
+      ? { flexGrow: 0, flexShrink: 0, height: (i) => (i === idx ? Math.min(400, Math.round(window.innerWidth * 1.02)) : 64) }
+      : { flexGrow: (i) => (i === idx ? GROW : 1), flexShrink: 1, height: 'auto' }
+  }
 
   useLayoutEffect(() => {
     const panels = root.current.querySelectorAll('.acc__panel')
-    gsap.set(panels, { flexGrow: (i) => (i === initial ? GROW : 1) })
+    const apply = () => gsap.set(panels, sizes(panels, activeRef.current))
+    apply()
+    const mq = window.matchMedia('(max-width: 767px)')
+    mq.addEventListener('change', apply)
+    return () => mq.removeEventListener('change', apply)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   useEffect(() => {
     const panels = root.current.querySelectorAll('.acc__panel')
+    activeRef.current = active
     if (first.current) { first.current = false; return }
-    if (prefersReduced()) { gsap.set(panels, { flexGrow: (i) => (i === active ? GROW : 1) }); return }
-    gsap.to(panels, { flexGrow: (i) => (i === active ? GROW : 1), duration: 1, ease: 'back.out(1.35)', overwrite: 'auto' })
+    if (prefersReduced()) { gsap.set(panels, sizes(panels, active)); return }
+    gsap.to(panels, { ...sizes(panels, active), duration: 1, ease: 'back.out(1.35)', overwrite: 'auto' })
     const p = panels[active]
     gsap.fromTo(p.querySelector('.acc__img'), { scale: 1.14 }, { scale: 1, duration: 1.4, ease: 'power3.out', overwrite: 'auto' })
     gsap.fromTo(p.querySelectorAll('.acc__body > *'), { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.8, ease: 'back.out(1.8)', stagger: 0.08, delay: 0.18, overwrite: 'auto' })

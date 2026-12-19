@@ -13,10 +13,11 @@ export default function Hero3D({ photo, alt, chips = [] }) {
     if (!el || prefersReduced()) return
     const plane = el.querySelector('.h3d__plane')
     const layers = [...el.querySelectorAll('[data-z]')]
-    layers.forEach((l) => gsap.set(l, { z: parseFloat(l.dataset.z) }))
+    const phone = window.matchMedia('(max-width: 767px)').matches
+    layers.forEach((l) => gsap.set(l, { z: phone ? 0 : parseFloat(l.dataset.z) }))
     const ctx = gsap.context(() => {
       // intro: layers fly in from depth with overshoot
-      gsap.from(layers, { z: -260, opacity: 0, duration: 1.4, ease: 'back.out(1.5)', stagger: 0.1, delay: window.__vdReady ? 0.2 : 1.4 })
+      gsap.from(layers, { z: phone ? 0 : -260, y: phone ? 24 : 0, opacity: 0, duration: 1.4, ease: 'back.out(1.5)', stagger: 0.1, delay: window.__vdReady ? 0.2 : 1.4 })
       // idle float for chips
       el.querySelectorAll('.h3d__chip').forEach((c, i) => gsap.to(c, { y: i % 2 ? 8 : -8, duration: 2.6 + i * 0.4, ease: 'sine.inOut', yoyo: true, repeat: -1 }))
     }, el)

@@ -20,7 +20,8 @@ export default function Preloader() {
     const bar = document.createElement('i')
     boot.appendChild(bar)
     const label = boot.querySelector('span')
-    const minTime = seen ? 0.5 : 1.3
+    const small = window.matchMedia('(max-width: 767px)').matches
+    const minTime = seen ? 0.4 : small ? 0.8 : 1.3
     const fontsReady = document.fonts.ready
     const tl = gsap.timeline({ paused: true })
     tl.fromTo(label, { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, ease: 'vd' }, 0)

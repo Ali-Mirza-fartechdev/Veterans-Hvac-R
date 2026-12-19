@@ -114,6 +114,7 @@ export default function Header() {
               <small>Main office</small>
               <b>{site.phone}</b>
             </a>
+            <a className="hdr__call" href={`tel:${site.tel}`} aria-label={`Call ${site.phone}`}><Icon name="phone" size={19} /></a>
             <Button to="/#schedule" variant="dark" className="hdr__cta">Free Estimate</Button>
             <button className="burger" aria-label={menu ? 'Close menu' : 'Open menu'} aria-expanded={menu} onClick={() => setMenu((m) => !m)} type="button">
               <i /><i />
